@@ -1,0 +1,62 @@
+{
+  "cues": {
+    "Image1": {
+      "file": "C:/Users/George/OneDrive/Pictures/Screenshots/Screenshot 2026-05-25 144727.png",
+      "file_type": "image"
+    },
+    "Image2": {
+      "file": "C:/Users/George/OneDrive/Pictures/Screenshots/Screenshot 2026-05-25 144746.png",
+      "file_type": "image"
+    },
+    "Image3": {
+      "file": "C:/Users/George/OneDrive/Pictures/Screenshots/Screenshot 2026-05-25 144805.png",
+      "file_type": "image"
+    },
+    "Image4": {
+      "file": "C:/Users/George/OneDrive/Pictures/Screenshots/Screenshot 2026-05-25 145045.png",
+      "file_type": "image"
+    },
+    "ListImage1": {
+      "file": "C:/Users/George/OneDrive/Pictures/Screenshots/Screenshot 2026-05-25 145116.png",
+      "file_type": "image"
+    },
+    "ListImage2": {
+      "file": "C:/Users/George/OneDrive/Pictures/Screenshots/Screenshot 2026-05-25 145145.png",
+      "file_type": "image"
+    },
+    "ListImage3": {
+      "file": "C:/Users/George/OneDrive/Pictures/Screenshots/Screenshot 2026-05-25 145237.png",
+      "file_type": "image"
+    },
+    "Image6": {
+      "file": "C:/Users/George/OneDrive/Pictures/Screenshots/Screenshot 2026-05-24 185309.png",
+      "file_type": "image"
+    },
+    "Image7": {
+      "file": "C:/Users/George/OneDrive/Pictures/Screenshots/Screenshot 2026-05-25 145355.png",
+      "file_type": "image"
+    },
+    "Image8": {
+      "file": "C:/Users/George/OneDrive/Pictures/Screenshots/Screenshot 2026-05-25 145420.png",
+      "file_type": "image"
+    },
+    "Image9": {
+      "file": "C:/Users/George/OneDrive/Pictures/Screenshots/Screenshot 2026-05-25 145435.png",
+      "file_type": "image"
+    },
+    "Image10": {
+      "file": "C:/Users/George/OneDrive/Pictures/Screenshots/Screenshot 2026-05-25 145452.png",
+      "file_type": "image"
+    },
+    "Image5": {
+      "file": "C:/Users/George/OneDrive/Pictures/Screenshots/Screenshot 2026-05-25 145059.png",
+      "file_type": "image"
+    }
+  },
+  "sfx": {
+    "dramatic sting": "C:/Users/George/Downloads/horror-stinger.mp3",
+    "soft whoosh": "D:/Sound effect/Whoosh (2).mp3",
+    "transition": "D:/Sound effect/camera-flash-sound-effect.mp3"
+  },
+  "bg_video": "C:/Users/George/Downloads/Minecraft Parkour 3 Minutes No Copyright Gameplay-1080x1920-mp4a.mp4"
+}
